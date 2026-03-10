@@ -1,0 +1,15 @@
+/* footer */
+footer{
+    background-color: rgb(29, 7, 7);
+    color: white;
+    text-align: center;
+    padding-left: 10px;
+    margin-top: 20px;
+}
+body{
+    background-image: url(Untitled.png);
+}
+/* contact */
+.contact{
+    text-align: center;
+}
